@@ -46,6 +46,6 @@ An AI-driven AutoML system that automatically analyzes datasets, detects the mac
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/AI-BASED-AUTOML-SYSTEM-FOR-AUTOMATIC-ALGORITHM-SELECTION.git
+git clone https://github.com/Mukesh1026/AI-BASED-AUTOML-SYSTEM-FOR-AUTOMATIC-ALGORITHM-SELECTION.git
 cd AI-BASED-AUTOML-SYSTEM-FOR-AUTOMATIC-ALGORITHM-SELECTION
 pip install -r requirements.txt
